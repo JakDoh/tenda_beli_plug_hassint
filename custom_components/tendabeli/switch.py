@@ -246,9 +246,6 @@ class TendaBeliSwitch(SwitchEntity):
     @property
     def icon(self) -> Optional[str]:
         """Return the appropriate icon for the switch."""
-        if not self.available:
-            return "mdi:power-socket-off-outline"
-        elif self.is_on:
-            return "mdi:power-socket"
-        else:
-            return "mdi:power-socket-off"
+        if self.is_on:
+            return "mdi:toggle-switch-variant"
+        return "mdi:toggle-switch-variant-off"
