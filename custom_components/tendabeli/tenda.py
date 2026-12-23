@@ -1026,6 +1026,7 @@ class TendaBeliServer:
         # Find the starting position of actual device data by looking for serial number pattern
         start_offset = 0
         serial_patterns = [re.compile(r'^E\d{16}$'),
+                           re.compile(r'^EA\d{15}$'),
                            re.compile(r'^EB\d{15}$'),
                            ]
         
